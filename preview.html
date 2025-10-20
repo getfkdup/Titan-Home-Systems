@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Titan Home Systems — Dual Preview</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:#0d1421; color:#e9eef7}
+  header{padding:14px 18px; border-bottom:1px solid rgba(255,255,255,.1); position:sticky; top:0; background:#0d1421}
+  .wrap{max-width:1200px; margin:0 auto; display:flex; gap:12px; align-items:center; justify-content:space-between}
+  .grid{display:grid; grid-template-columns: 1fr 390px; gap:16px; max-width:1200px; margin:16px auto; padding:16px}
+  .frame{background:#0b111c; border:1px solid rgba(255,255,255,.12); border-radius:14px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  .label{padding:10px 14px; font-size:14px; color:#b8c7df; border-bottom:1px solid rgba(255,255,255,.08)}
+  .desktop iframe{width:100%; height:900px; border:0}
+  .mobile{width:390px}
+  .mobile iframe{width:390px; height:844px; border:0}
+  footer{max-width:1200px; margin:0 auto; padding:10px 16px 24px; color:#9bb0cf; font-size:14px}
+  a{color:#8fb4ff}
+  @media (max-width: 1050px){
+    .grid{grid-template-columns:1fr; }
+    .mobile{width:100%}
+    .mobile iframe{width:100%}
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <strong>Dual Preview</strong>
+      <div>
+        <a href="index.html" target="_blank">Open Site</a> ·
+        <a href="preview-desktop.html" target="_blank">Desktop Only</a> ·
+        <a href="preview-mobile.html" target="_blank">Mobile Only</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="frame desktop">
+      <div class="label">Desktop — 1440 × 900</div>
+      <iframe src="index.html"></iframe>
+    </section>
+    <section class="frame mobile">
+      <div class="label">Mobile — 390 × 844 (iPhone 15 Pro size)</div>
+      <iframe src="index.html"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    Tip: Open the links above in a new window to interact and scroll.
+  </footer>
+</body>
+</html>

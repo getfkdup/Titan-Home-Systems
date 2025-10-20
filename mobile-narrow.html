@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Titan — Mobile Width Preview (No iFrame)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{margin:0; background:#0d1421; display:grid; place-items:center; min-height:100vh}
+  .phone{width:390px; max-width:100%; border:1px solid rgba(255,255,255,.12); border-radius:20px; overflow:hidden; box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .phone iframe{display:block; width:100%; height:86vh; border:0}
+  .note{color:#a9b7cf; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; text-align:center; margin:10px 0; font-size:14px}
+  @supports not (display:grid){
+    .note{display:block}
+  }
+</style>
+</head>
+<body>
+  <div class="phone">
+    <iframe src="index.html"></iframe>
+  </div>
+  <div class="note">If the preview appears blank on iOS, open <a href="index.html">index.html</a> directly.</div>
+</body>
+</html>
